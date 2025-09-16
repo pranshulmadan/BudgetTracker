@@ -1,0 +1,21 @@
+
+AUGUST 2025
+Date        | Item           | Amount Spent
+-------------------------------------------
+08/10/2025 | orange         | $  10.00
+
+SEPTEMBER 2025
+Date        | Item           | Amount Spent
+-------------------------------------------
+09/15/2025 | orange         | $   5.00
+
+---------------------------
+Total amount spent: $15.00
+Remaining budget: $385.00
+
+--- Total Spent by Item ---
+orange : $15.00
+
+--- Total Spent by Month ---
+2025-08 : $10.00
+2025-09 : $5.00
